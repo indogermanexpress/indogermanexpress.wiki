@@ -1,0 +1,3 @@
+Indo German Express’s [German B2 online course](https://www.indogermanexpress.com/courses/german-b2-Intermediate-course) is ideal for upper-intermediate learners seeking fluency. The course focuses on advanced grammar, writing, and speaking skills, enabling you to communicate effectively in professional and academic contexts. Join now to deepen your language proficiency and prepare for certification exams.
+
+![alt](https://www.indogermanexpress.com/images/Group.png)
