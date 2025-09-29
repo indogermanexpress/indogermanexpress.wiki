@@ -1,3 +1,3 @@
 Indo German Express is your go-to for the best [**online German language course in India**](https://www.indogermanexpress.com/course). Our courses cater to Indian learners with flexible timings and culturally relevant examples. Learn German effectively from expert instructors and gain skills valuable for global opportunities in education and employment. 
 
-![alt](blob:chrome-extension://agionbommeaifngbhincahgmoflcikhm/cc52583a-6df4-4151-8768-aadcd404280b)
+![alt](https://www.indogermanexpress.com/IndogermanExpress/entrepreneurs-meeting-office.jpg)
