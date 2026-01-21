@@ -1,0 +1,3 @@
+Advance your German skills with the **_[German B1 online course](https://www.indogermanexpress.com/courses/german-b1-Intermediate-course)_** at Indo German Express. Designed to improve intermediate proficiency, this course enhances your grammar, vocabulary, and conversational abilities. Prepare confidently for exams or real-life situations with expert guidance and comprehensive lessons tailored for B1 learners. 
+
+![German B1 Online Course](https://www.indogermanexpress.com/images/Group.png)
