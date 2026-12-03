@@ -1,6 +1,6 @@
 Finishing A1 German is a great achievement. You can introduce yourself, order food and handle simple everyday situations. But it is at A2 that German starts to feel useful in real life. This is the level where learners begin holding simple conversations, sharing opinions and understanding short news items, and for many people it is an important stepping stone toward work, study or residency goals in Germany.
 
-![alt](https://www.indogermanexpress.com/IndogermanExpress/beautiful-young-modern-girl-with-red-hair-holds-digital-tablet-sits-stairs-near-museum%20(1).jpg)
+![alt](https://c10.patreonusercontent.com/4/patreon-media/p/post/177131634/57029633ad104d319a847a18ec67ff24/eyJhIjoxLCJ3Ijo4MjB9/1.jpeg?token-hash=y6nJUumcGqm-n1oyGVNVf17d4Dk3AX3tjJOIACWonII%3D&token-time=1797552000)
 
 Indo German Express, an online German language institute operated by IGE Language Institute Private Limited, offers a live [_**German A2 Online Course**_](https://www.indogermanexpress.com/courses/german-a2-beginner-course) along with combination pathways for learners who want to progress faster. This article explains what A2 covers, who it suits, and how to approach A2 if you are looking for an intensive German course online.
 
