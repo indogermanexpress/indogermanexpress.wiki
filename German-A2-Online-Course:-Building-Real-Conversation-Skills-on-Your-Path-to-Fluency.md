@@ -114,9 +114,9 @@ A German A2 online course is where learners start using German with real confide
 
 Find out whether the A2 course or a combination pathway suits your goals. Book a free demo class, take the placement test and speak with the team about upcoming batches.
 
-**• Call:** [+91 85271 57725](tel:8527157725) or [+91 99426 12976](tel:9942612976)
+**• Call:** +91 85271 57725 or +91 99426 12976
 
-**• WhatsApp:** [**+91 99426 12976**](tel:9942612976)
+**• WhatsApp:** +91 99426 12976
 
 **• Email:** [_**info@indogermanexpress.com**_](mailto:info@indogermanexpress.com)
 
