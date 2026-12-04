@@ -18,7 +18,7 @@ Indo German Express, an online German language institute operated by IGE Languag
 
 In practical terms, this is the stage where German moves from memorized phrases to flexible communication. Instead of only answering questions, you begin to describe experiences, explain what you like or dislike and follow short pieces of real German.
 
-**How A2 Differs From A1**
+**How A2 Differs from A1**
 
 At A1, the focus is on survival German. Indo German Express describes its A1 course as covering grammar patterns, greetings, self-introductions and basic phrases for everyday situations such as shopping and ordering food. These are essential building blocks, but they are mostly about recognizing and repeating useful phrases.
 
@@ -38,7 +38,7 @@ The A2 course is designed for learners who have already completed A1 or have equ
 
 Indo German Express notes that its mission includes supporting both people living in Germany and those preparing for Permanent Residency requirements through Goethe or TELC exam preparation.
 
-**Not Sure If You Are Ready?**
+**Not Sure If You are Ready?**
 
 If you have studied German before but are unsure of your level, Indo German Express offers a German placement test to help identify the right starting point. Starting at the correct level avoids repeating material you already know, or jumping ahead before you are ready.
 
@@ -72,11 +72,11 @@ _**Combination Courses**_
 
 Rather than enrolling level by level, learners can choose a combined pathway:
 
-**• A1+A2:** from basic introductions to elementary conversations
+**• A1+A2:** From basic introductions to elementary conversations
 
-**• A2+B1:** bridging the elementary and intermediate levels
+**• A2+B1:** Bridging the elementary and intermediate levels
 
-**• A1+A2+B1:** the most comprehensive pathway from beginner to intermediate, including Goethe and TELC preparation
+**• A1+A2+B1:** The most comprehensive pathway from beginner to intermediate, including Goethe and TELC preparation
 
 The institute's descriptions of some combination courses do not line up exactly with their names, so it is worth confirming the prerequisite level with the team before enrolling.
 
